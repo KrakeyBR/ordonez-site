@@ -4,7 +4,7 @@ export const siteConfig = {
   domain: "https://ordonezadvocacia.com.br",
   description:
     "Advocacia de trânsito com atuação em multas, pontos, suspensão e cassação da CNH, Lei Seca e processos administrativos.",
-  whatsapp: "556298452-2442",
+  whatsapp: "5562984522442",
   phone: "(62) 98452-2442",
   email: "guilherme_ordonez@hotmail.com",
   instagram: "https://www.instagram.com/advguilhermeordonez",
