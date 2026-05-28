@@ -1,7 +1,8 @@
 export const siteConfig = {
   name: "Ordonez Advocacia de Trânsito",
   shortName: "Ordonez",
-  domain: "https://ordonezadvocacia.com.br",
+  domain: "www.ordonezadvocacia.com.br",
+  url: "https://www.ordonezadvocacia.com.br",
   description:
     "Advocacia de trânsito com atuação em multas, pontos, suspensão e cassação da CNH, Lei Seca e processos administrativos.",
   whatsapp: "5562984522442",
